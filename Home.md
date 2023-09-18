@@ -5,3 +5,5 @@ Welcome to the introduction wiki!
 
 1.3 We downloaded and worked with Spring Initializer. 
 
+1.5 Moving through the video pretty well. I still am very confused because there is a lot to learn but I am getting more familiar with IntelliJ.
+
