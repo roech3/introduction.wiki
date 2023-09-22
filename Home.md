@@ -7,3 +7,5 @@ Welcome to the introduction wiki!
 
 1.5 Moving through the video pretty well. I still am very confused because there is a lot to learn but I am getting more familiar with IntelliJ.
 
+1.6 Added more names to the data base. Assigned UUIDs to each name I put into the server. 
+
