@@ -9,5 +9,7 @@ Welcome to the introduction wiki!
 
 1.6 Added more names to the data base. Assigned UUIDs to each name I put into the server. 
 
+1.9 We are creating a new database to send all the people to. I updated my Maven to get all of the new annotations to work. I had to go to pom.xml, highlight dependency, go to maven, and reload projects. Now I have all the new annotations and am ready to move on. 
+
 
 
